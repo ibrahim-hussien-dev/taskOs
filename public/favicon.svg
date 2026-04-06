@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="#020008"/>
+  
+  <!-- Outer ring glow -->
+  <circle cx="16" cy="16" r="13" fill="none" stroke="#7c3aed" stroke-width="0.5" opacity="0.6"/>
+  
+  <!-- Rocket body -->
+  <ellipse cx="16" cy="13" rx="4" ry="7" fill="#a78bfa"/>
+  
+  <!-- Rocket tip -->
+  <polygon points="16,4 13,10 19,10" fill="#22d3ee"/>
+  
+  <!-- Rocket window -->
+  <circle cx="16" cy="12" r="2" fill="#020008"/>
+  <circle cx="16" cy="12" r="1.2" fill="#22d3ee" opacity="0.8"/>
+  
+  <!-- Rocket fins -->
+  <polygon points="12,18 10,22 14,20" fill="#7c3aed"/>
+  <polygon points="20,18 22,22 18,20" fill="#7c3aed"/>
+  
+  <!-- Flame -->
+  <ellipse cx="16" cy="22" rx="2.5" ry="3" fill="#f472b6" opacity="0.9"/>
+  <ellipse cx="16" cy="23" rx="1.5" ry="2" fill="#fbbf24" opacity="0.9"/>
+  <ellipse cx="16" cy="24" rx="0.8" ry="1.2" fill="white" opacity="0.8"/>
+  
+  <!-- Stars -->
+  <circle cx="5" cy="6" r="0.8" fill="white" opacity="0.8"/>
+  <circle cx="27" cy="9" r="0.6" fill="#a78bfa" opacity="0.9"/>
+  <circle cx="8" cy="25" r="0.5" fill="#22d3ee" opacity="0.7"/>
+  <circle cx="26" cy="24" r="0.8" fill="white" opacity="0.6"/>
+  <circle cx="25" cy="5" r="0.5" fill="#f472b6" opacity="0.8"/>
+</svg>
